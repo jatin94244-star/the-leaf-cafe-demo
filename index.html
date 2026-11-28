@@ -1,0 +1,229 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="description" content="Explore The Leaf Cafe concept in Bhopal. A cosy cafe experience for coffee, conversations and good moments.">
+
+  <title>The Leaf Cafe | Coffee & Good Moments</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- DEMO NOTICE -->
+  <div class="demo-notice">
+    Independent website concept • Not the official cafe website
+  </div>
+
+  <!-- NAVIGATION -->
+  <header class="header">
+    <a href="#home" class="logo">THE LEAF<span>.</span></a>
+
+    <button class="menu-toggle" id="menuToggle"
+      aria-label="Toggle navigation"
+      aria-expanded="false">
+      ☰
+    </button>
+
+    <nav id="navMenu">
+      <a href="#home">Home</a>
+      <a href="#about">Our Story</a>
+      <a href="#menu">Menu</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero-overlay"></div>
+
+      <div class="hero-content">
+        <p class="tagline">A LITTLE PLACE TO UNWIND</p>
+
+        <h1>
+          Good Coffee.<br>
+          <span>Better Moments.</span>
+        </h1>
+
+        <p class="hero-description">
+          Discover a cosy corner for coffee,
+          conversations and unforgettable moments.
+        </p>
+
+        <a href="#menu" class="btn">
+          Explore Menu <span>↗</span>
+        </a>
+      </div>
+
+      <div class="hero-bottom">
+        <span>COFFEE · CONNECTION · COMFORT</span>
+        <span>BHOPAL, INDIA</span>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="about section-padding">
+
+      <div class="about-image">
+        <img
+          src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=900"
+          alt="Coffee being freshly prepared">
+      </div>
+
+      <div class="about-content">
+        <p class="tagline">WELCOME TO THE LEAF</p>
+
+        <h2>
+          A Space To<br>
+          <span>Slow Down.</span>
+        </h2>
+
+        <p>
+          Good coffee, warm conversations and moments
+          worth remembering. Discover a cosy cafe
+          experience in the heart of Bhopal.
+        </p>
+
+        <a href="#contact" class="text-link">
+          Get In Touch ↗
+        </a>
+      </div>
+
+    </section>
+
+    <!-- MENU -->
+    <section id="menu" class="menu section-padding">
+
+      <div class="section-heading">
+        <p class="tagline">A TASTE OF COMFORT</p>
+        <h2>Explore Our <span>Menu.</span></h2>
+        <p>
+          A selection of illustrative categories
+          for this website concept.
+        </p>
+      </div>
+
+      <div class="menu-grid">
+
+        <article class="menu-card">
+          <div class="menu-image">
+            <img
+              src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=700"
+              alt="Cup of hot coffee">
+          </div>
+
+          <div class="menu-info">
+            <span>01 / COFFEE</span>
+            <h3>Hot Coffee</h3>
+            <p>Freshly brewed coffee moments.</p>
+          </div>
+        </article>
+
+        <article class="menu-card">
+          <div class="menu-image">
+            <img
+              src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=700"
+              alt="Cold coffee beverage">
+          </div>
+
+          <div class="menu-info">
+            <span>02 / REFRESH</span>
+            <h3>Cold Beverages</h3>
+            <p>Refreshing drinks for every mood.</p>
+          </div>
+        </article>
+
+        <article class="menu-card">
+          <div class="menu-image">
+            <img
+              src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=700"
+              alt="Chocolate dessert">
+          </div>
+
+          <div class="menu-info">
+            <span>03 / SWEETNESS</span>
+            <h3>Desserts</h3>
+            <p>A sweet finish to your day.</p>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="note">
+        Illustrative menu only. Actual menu and offerings
+        must be confirmed by the business.
+      </p>
+
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact section-padding">
+
+      <div class="contact-content">
+
+        <p class="tagline">COME SAY HELLO</p>
+
+        <h2>
+          Let's Make It<br>
+          A <span>Coffee Day.</span>
+        </h2>
+
+        <p>
+          Looking for a place to relax, connect
+          and enjoy a good cup of coffee?
+        </p>
+
+        <a href="#about" class="btn contact-btn">
+          Discover More ↗
+        </a>
+
+        <div class="location-info">
+          <span>LOCATION</span>
+          <p>Bhopal, Madhya Pradesh, India</p>
+          <small>Exact business address to be confirmed.</small>
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+
+    <a href="#home" class="logo footer-logo">
+      THE LEAF<span>.</span>
+    </a>
+
+    <p>
+      A website concept created with care
+      by an independent student developer.
+    </p>
+
+    <p class="footer-disclaimer">
+      Unofficial demonstration concept.
+      Not affiliated with or endorsed by The Leaf Cafe.
+    </p>
+
+    <p class="copyright">
+      © <span id="currentYear"></span> Demo Design.
+    </p>
+
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
